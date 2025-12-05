@@ -1,6 +1,6 @@
 # EX 6: MOVING FILES BETWEEN VIRTUAL MACHINES
-## Name: ARCHANA S
-## Reg.No: 212223040019
+## Name: JWALAMUKHI S
+## Reg.No: 212223040079
 
 ## Aim:
 To move the files between virtual machine.
